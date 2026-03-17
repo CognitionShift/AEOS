@@ -71,9 +71,14 @@ alembic upgrade head
   action: continue
 ```
 
-## Specification
+## Documentation
 
-See **[spec/SPECIFICATION.md](spec/SPECIFICATION.md)** for the full specification.
+| Document | Audience | Description |
+|----------|----------|-------------|
+| **[Getting Started](docs/getting-started.md)** | Authors (new) | Write your first AEOS document in 15 minutes |
+| **[Writing Guide](docs/writing-guide.md)** | Authors | Best practices, patterns, anti-patterns, and a pre-publish checklist |
+| **[Agent Implementation Guide](docs/agent-guide.md)** | Developers | Build an agent that parses and executes AEOS documents — parsing, execution loop, failure handling, logging |
+| **[Specification](spec/SPECIFICATION.md)** | Reference | Complete specification — manifests, step anatomy, conditionals, monitors, decision trees, parser rules |
 
 ## Operations Lifecycle
 
